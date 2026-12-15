@@ -10,7 +10,10 @@
 
 <img width="522" height="732" alt="image" src="https://github.com/user-attachments/assets/6d8eb140-0429-4cd7-ac63-bb69ef55b61f" />
 
+<img width="760" height="336" alt="image" src="https://github.com/user-attachments/assets/945ac0d4-1953-4fdb-af64-84d975ea1f14" />
+
 
 ## result
 
-<img width="760" height="336" alt="image" src="https://github.com/user-attachments/assets/ca54c209-e055-40b1-8170-8db4d036fb2d" />
+<img width="534" height="260" alt="image" src="https://github.com/user-attachments/assets/f27322f9-b44b-46e5-959b-c859746245ad" />
+
