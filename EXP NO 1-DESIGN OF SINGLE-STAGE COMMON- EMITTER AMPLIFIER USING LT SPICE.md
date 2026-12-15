@@ -13,8 +13,13 @@
 
 ## circuit diagram
 
-## graph
+<img width="953" height="665" alt="image" src="https://github.com/user-attachments/assets/a71d60bd-50fb-448b-9317-ffdec43df28f" />
 
-## calculation
+
+## graph
+<img width="954" height="654" alt="image" src="https://github.com/user-attachments/assets/09ac9915-3968-4c43-bcc2-11e7af93bbfb" />
+
+
 
 ## result
+<img width="820" height="357" alt="image" src="https://github.com/user-attachments/assets/955a5920-65f3-4481-8be7-6cf6ff0b9b39" />
