@@ -9,7 +9,13 @@
 
 
 ## ADS circuit diagram
+<img width="653" height="484" alt="image" src="https://github.com/user-attachments/assets/63ef9089-8328-4fb2-9157-9545dcac1eab" />
+
 
 ## output waveforms
+<img width="925" height="491" alt="image" src="https://github.com/user-attachments/assets/4a1d8217-0afc-4285-99ea-b8469e7b74df" />
+
 
 ## result
+<img width="450" height="212" alt="image" src="https://github.com/user-attachments/assets/bd7fcebe-45c3-4ee3-893a-efe361952561" />
+
