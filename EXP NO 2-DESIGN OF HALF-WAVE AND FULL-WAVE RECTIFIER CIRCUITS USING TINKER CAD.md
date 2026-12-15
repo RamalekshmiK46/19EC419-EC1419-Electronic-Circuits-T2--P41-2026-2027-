@@ -8,9 +8,16 @@
 
 
 ## tinker cad circuit diagram
-
-## ripple factor calculation
+<img width="572" height="959" alt="image" src="https://github.com/user-attachments/assets/e5957ef1-2595-46cf-a445-3b5c3bb48cce" />
 
 ## output graph
+Half wave rectifier 
+<img width="866" height="513" alt="image" src="https://github.com/user-attachments/assets/1a3b4381-f21a-40f9-8fee-5eb8dd9b5d39" />
+
+Full wave rectifier
+<img width="822" height="524" alt="image" src="https://github.com/user-attachments/assets/ab191b04-9324-478d-a582-b473928cd75b" />
+
 
 ## result
+<img width="412" height="123" alt="image" src="https://github.com/user-attachments/assets/03fd14e1-5e62-443a-b505-1da671236f08" />
+
