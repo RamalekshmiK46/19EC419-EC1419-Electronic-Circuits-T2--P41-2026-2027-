@@ -5,9 +5,14 @@
 <img width="661" height="592" alt="image" src="https://github.com/user-attachments/assets/e09e8377-c841-434f-a6e6-27394cb075ce" />
 <img width="643" height="150" alt="image" src="https://github.com/user-attachments/assets/20f3fa20-64ed-4f77-bd24-223155f63f1d" />
 
+## circuit diagram
 
-## tabulation
+<img width="493" height="292" alt="image" src="https://github.com/user-attachments/assets/c4a0ddc2-c599-431e-9d8e-696ad1fe369e" />
+
 
 ## attach graph sheet
+<img width="738" height="395" alt="image" src="https://github.com/user-attachments/assets/a1fd9426-d7d1-4b33-b602-9b6be3c0c4fe" />
+
 
 ## result
+<img width="394" height="134" alt="image" src="https://github.com/user-attachments/assets/5a23d676-5cdf-4b45-ab97-e6554ffac85e" />
